@@ -1,0 +1,15 @@
+../Core/Src/display.c:23:6:writing	1
+../Core/Src/display.c:30:6:reg_select_command	1
+../Core/Src/display.c:39:6:reg_select_data	1
+../Core/Src/display.c:48:6:display_init	1
+../Core/Src/display.c:112:6:set_window	1
+../Core/Src/display.c:128:6:painting	10
+../Core/Src/display.c:184:13:fill_convex_polygon.constprop	35
+../Core/Src/display.c:234:13:transform_and_draw.constprop	46
+../Core/Src/display.c:246:6:draw_digit.part.0	57
+../Core/Src/display.c:168:6:display_control	1
+../Core/Src/display.c:175:6:display_fill_rect	1
+../Core/Src/display.c:246:6:draw_digit	2
+../Core/Src/display.c:346:6:display_speed_drawing	6
+../Core/Src/display.c:365:6:display_gear_drawing	3
+../Core/Src/display.c:370:6:display_rpm_drawing	7
